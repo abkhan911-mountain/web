@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radiant College</title>
+    <style>
+      table,tr,th,td {
+        border: 1px solid black;
+        border-collapse: collapse;
+      }
+      td{
+        background-color: lightgray;
+      }
+      th{
+        background-color: beige;
+      }
+    </style>
+  </head>
+    <body>
+      <!--Table tag-->
+      <table>
+        <caption>Student's data</caption>
+        <tr>
+          <th>First name</th>
+          <th>Last name</th>
+          <th>Age</th>
+        </tr>
+        <tr>
+          <td>John</td>
+          <td>The Don</td>
+          <td>25</td>
+        </tr>
+        <tr>
+          <td>Smith</td>
+          <td>Johnsons</td>
+          <td>24</td>
+        </tr>
+        <tr>
+          <td>Harry</td>
+          <td>Garrison</td>
+          <td>36</td>
+        </tr>
+      </table>
+    </body>
+  <style>
+    table {
+      width: 80%;
+      /* or any size like 500px */
+    }
+
+  th, td {
+  padding: 50px;  /* increases height by adding space inside cells */
+}
+th {
+  font-size: 35px;
+}
+
+td {
+  font-size: 33px;
+}
+tr:hover {
+  background-color: #f7f2d8;
+  cursor: pointer;
+}
+th, td {
+  text-align: center;
+}
+table {
+  border-radius: 10px;
+  overflow: hidden; /* ensures rounded corners work on inner borders */
+}
+tr {
+  transition: 0.3s;
+}
+
+tr:hover {
+  transform: scale(1.02);
+}
+  </style>
+</html>
