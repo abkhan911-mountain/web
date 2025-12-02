@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lists in HTML</title>
+    </head>
+    <body>
+      <h2>Computer Primary Component</h2>
+      <ol type="i">
+          <li>Input Device</li>
+          <ol>
+            <li>Direct Input</li>
+            <ol>
+              <li>Scanner</li>
+            </ol>
+            <li>Indirect Input</li>
+            <ol>
+              <li>Mouse</li>
+              <li>Keyboard</li>
+            </ol>
+          </ol>
+          <li>Output Device</li>
+          <ol>
+            <li>Monitor</li>
+            <ol>
+              <li>CRT monitor</li>
+              <li>LCD monitor</li>
+            </ol>
+            <li>Speaker</li>
+          </ol>
+          <li>Processing Device</li>
+          <ol>
+            <li>ALU</li>
+            <ol>
+              <li>Arithimetic Unit</li>
+              <li>Logic Unit</li>
+            </ol>
+            <li>CU</li>
+          </ol>
+          <li>Storage Device</li>
+          <ol>
+            <li>Primary Storage</li>
+            <ol>
+              <li>RAM</li>
+              <ol>
+                <li>SRAM</li>
+                <li>DRAM</li>
+              </ol>
+            </ol>
+          </ol>
+      </ol>
+    </body>
+</html>
